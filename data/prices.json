@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 12:09",
+  "updated_at": "2026-11-30 21:46",
   "source": [
     "ルデヤ",
     "森森"
@@ -400,10 +400,10 @@
         "name": "30th CELEBRATION BOX",
         "group": "box",
         "shops": {
-          "ルデヤ": 14000,
+          "ルデヤ": 13500,
           "森森": null
         },
-        "best_price": 14000,
+        "best_price": 13500,
         "best_shop": "ルデヤ",
         "notes": {
           "ルデヤ": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可"
@@ -415,20 +415,20 @@
         "name": "ストームエメラルダ BOX",
         "group": "box",
         "shops": {
-          "ルデヤ": 6500,
+          "ルデヤ": 6000,
           "森森": null
         },
-        "best_price": 6500,
+        "best_price": 6000,
         "best_shop": "ルデヤ",
         "notes": {
           "ルデヤ": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可"
         },
         "cost": 6000,
-        "profit": 500
+        "profit": 0
       }
     ],
-    "total_best": 20500,
-    "total_rudeya": 20500,
+    "total_best": 19500,
+    "total_rudeya": 19500,
     "sets_total_best": 0,
     "sets_total_rudeya": 0,
     "set9_sealed": {

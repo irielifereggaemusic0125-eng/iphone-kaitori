@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 07:14",
+  "updated_at": "2026-12-01 12:43",
   "source": [
     "ルデヤ",
     "森森"
@@ -80,12 +80,12 @@
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 225500,
+            "ルデヤ": 224500,
             "森森": null
           },
-          "best_price": 225500,
+          "best_price": 224500,
           "best_shop": "ルデヤ",
-          "diff": -14300
+          "diff": -15300
         },
         {
           "color": "ブラック",
@@ -142,32 +142,32 @@
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 206000,
+            "ルデヤ": 206500,
             "森森": null
           },
-          "best_price": 206000,
+          "best_price": 206500,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -13300
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 206000,
+            "ルデヤ": 206500,
             "森森": null
           },
-          "best_price": 206000,
+          "best_price": 206500,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -13300
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 204000,
+            "ルデヤ": 204500,
             "森森": null
           },
-          "best_price": 204000,
+          "best_price": 204500,
           "best_shop": "ルデヤ",
-          "diff": -15800
+          "diff": -15300
         }
       ]
     },
@@ -400,10 +400,10 @@
         "name": "30th CELEBRATION BOX",
         "group": "box",
         "shops": {
-          "ルデヤ": 13500,
+          "ルデヤ": 13200,
           "森森": null
         },
-        "best_price": 13500,
+        "best_price": 13200,
         "best_shop": "ルデヤ",
         "notes": {
           "ルデヤ": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可"
@@ -427,8 +427,8 @@
         "profit": 0
       }
     ],
-    "total_best": 19500,
-    "total_rudeya": 19500,
+    "total_best": 19200,
+    "total_rudeya": 19200,
     "sets_total_best": 0,
     "sets_total_rudeya": 0,
     "set9_sealed": {

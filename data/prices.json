@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 12:23",
+  "updated_at": "2026-12-05 20:24",
   "source": [
     "ルデヤ",
     "森森"
@@ -53,29 +53,29 @@
       "list_price": 239800,
       "shop_info": {
         "ルデヤ": {
-          "price": 229000,
+          "price": 228000,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 229000,
+        "ルデヤ": 228000,
         "森森": null
       },
-      "best_price": 229000,
+      "best_price": 228000,
       "best_shop": "ルデヤ",
-      "diff": -10800,
+      "diff": -11800,
       "colors": [
         {
           "color": "バーガンディ",
           "shops": {
-            "ルデヤ": 229000,
+            "ルデヤ": 228000,
             "森森": null
           },
-          "best_price": 229000,
+          "best_price": 228000,
           "best_shop": "ルデヤ",
-          "diff": -10800
+          "diff": -11800
         },
         {
           "color": "グレイシャー",
@@ -142,32 +142,32 @@
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 206500,
+            "ルデヤ": 209500,
             "森森": null
           },
-          "best_price": 206500,
+          "best_price": 209500,
           "best_shop": "ルデヤ",
-          "diff": -13300
+          "diff": -10300
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 206500,
+            "ルデヤ": 209500,
             "森森": null
           },
-          "best_price": 206500,
+          "best_price": 209500,
           "best_shop": "ルデヤ",
-          "diff": -13300
+          "diff": -10300
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 204500,
+            "ルデヤ": 207000,
             "森森": null
           },
-          "best_price": 204500,
+          "best_price": 207000,
           "best_shop": "ルデヤ",
-          "diff": -15300
+          "diff": -12800
         }
       ]
     },
@@ -204,22 +204,22 @@
         {
           "color": "ディープブルー",
           "shops": {
-            "ルデヤ": 180000,
+            "ルデヤ": 184000,
             "森森": null
           },
-          "best_price": 180000,
+          "best_price": 184000,
           "best_shop": "ルデヤ",
-          "diff": -14800
+          "diff": -10800
         },
         {
           "color": "コズミックオレンジ",
           "shops": {
-            "ルデヤ": 180000,
+            "ルデヤ": 181000,
             "森森": null
           },
-          "best_price": 180000,
+          "best_price": 181000,
           "best_shop": "ルデヤ",
-          "diff": -14800
+          "diff": -13800
         }
       ]
     },
@@ -229,22 +229,32 @@
       "list_price": 179800,
       "shop_info": {
         "ルデヤ": {
-          "price": 175000,
+          "price": 178000,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +300円"
         }
       },
       "shops": {
-        "ルデヤ": 175000,
+        "ルデヤ": 178000,
         "森森": null
       },
-      "best_price": 175000,
+      "best_price": 178000,
       "best_shop": "ルデヤ",
-      "diff": -4800,
+      "diff": -1800,
       "colors": [
         {
           "color": "シルバー",
+          "shops": {
+            "ルデヤ": 178000,
+            "森森": null
+          },
+          "best_price": 178000,
+          "best_shop": "ルデヤ",
+          "diff": -1800
+        },
+        {
+          "color": "ディープブルー",
           "shops": {
             "ルデヤ": 175000,
             "森森": null
@@ -254,24 +264,14 @@
           "diff": -4800
         },
         {
-          "color": "ディープブルー",
-          "shops": {
-            "ルデヤ": 171000,
-            "森森": null
-          },
-          "best_price": 171000,
-          "best_shop": "ルデヤ",
-          "diff": -8800
-        },
-        {
           "color": "コズミックオレンジ",
           "shops": {
-            "ルデヤ": 171000,
+            "ルデヤ": 175000,
             "森森": null
           },
-          "best_price": 171000,
+          "best_price": 175000,
           "best_shop": "ルデヤ",
-          "diff": -8800
+          "diff": -4800
         }
       ]
     }

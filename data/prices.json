@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 07:28",
+  "updated_at": "2026-12-16 13:13",
   "source": [
     "ルデヤ",
     "森森"
@@ -115,59 +115,59 @@
       "list_price": 219800,
       "shop_info": {
         "ルデヤ": {
-          "price": 207000,
+          "price": 206200,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 207000,
+        "ルデヤ": 206200,
         "森森": null
       },
-      "best_price": 207000,
+      "best_price": 206200,
       "best_shop": "ルデヤ",
-      "diff": -12800,
+      "diff": -13600,
       "colors": [
         {
           "color": "バーガンディ",
           "shops": {
-            "ルデヤ": 207000,
+            "ルデヤ": 206200,
             "森森": null
           },
-          "best_price": 207000,
+          "best_price": 206200,
           "best_shop": "ルデヤ",
-          "diff": -12800
+          "diff": -13600
         },
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 206000,
+            "ルデヤ": 205200,
             "森森": null
           },
-          "best_price": 206000,
+          "best_price": 205200,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -14600
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 206000,
+            "ルデヤ": 205200,
             "森森": null
           },
-          "best_price": 206000,
+          "best_price": 205200,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -14600
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 205000,
+            "ルデヤ": 204200,
             "森森": null
           },
-          "best_price": 205000,
+          "best_price": 204200,
           "best_shop": "ルデヤ",
-          "diff": -14800
+          "diff": -15600
         }
       ]
     },
@@ -400,13 +400,13 @@
         "name": "30th CELEBRATION BOX",
         "group": "box",
         "shops": {
-          "ルデヤ": null,
+          "ルデヤ": 18100,
           "森森": null
         },
-        "best_price": null,
-        "best_shop": null,
+        "best_price": 18100,
+        "best_shop": "ルデヤ",
         "notes": {
-          "ルデヤ": "お申込一時停止中 新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可"
+          "ルデヤ": "新品未開封/シュリンク付きのみの買取となります。 箱潰れや痛み具合によって減額又は着払いにて返送となります。 シュリンクが切れているものは買取不可"
         },
         "cost": null,
         "profit": null
@@ -427,8 +427,8 @@
         "profit": 0
       }
     ],
-    "total_best": 6000,
-    "total_rudeya": 6000,
+    "total_best": 24100,
+    "total_rudeya": 24100,
     "sets_total_best": 0,
     "sets_total_rudeya": 0,
     "set9_sealed": null

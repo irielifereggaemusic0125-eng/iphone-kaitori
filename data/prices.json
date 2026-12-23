@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:58",
+  "updated_at": "2026-12-23 18:27",
   "source": [
     "ルデヤ",
     "森森"
@@ -11,39 +11,39 @@
       "list_price": 364800,
       "shop_info": {
         "ルデヤ": {
-          "price": 351000,
+          "price": 353900,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 351000,
+        "ルデヤ": 353900,
         "森森": null
       },
-      "best_price": 351000,
+      "best_price": 353900,
       "best_shop": "ルデヤ",
-      "diff": -13800,
+      "diff": -10900,
       "colors": [
         {
           "color": "ナイトスカイ",
           "shops": {
-            "ルデヤ": 351000,
+            "ルデヤ": 353900,
             "森森": null
           },
-          "best_price": 351000,
+          "best_price": 353900,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -10900
         },
         {
           "color": "スターホワイト",
           "shops": {
-            "ルデヤ": 351000,
+            "ルデヤ": 353900,
             "森森": null
           },
-          "best_price": 351000,
+          "best_price": 353900,
           "best_shop": "ルデヤ",
-          "diff": -13800
+          "diff": -10900
         }
       ]
     },
@@ -53,59 +53,59 @@
       "list_price": 239800,
       "shop_info": {
         "ルデヤ": {
-          "price": 230500,
+          "price": 231200,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 230500,
+        "ルデヤ": 231200,
         "森森": null
       },
-      "best_price": 230500,
+      "best_price": 231200,
       "best_shop": "ルデヤ",
-      "diff": -9300,
+      "diff": -8600,
       "colors": [
         {
           "color": "バーガンディ",
           "shops": {
-            "ルデヤ": 230500,
+            "ルデヤ": 231200,
             "森森": null
           },
-          "best_price": 230500,
+          "best_price": 231200,
           "best_shop": "ルデヤ",
-          "diff": -9300
+          "diff": -8600
         },
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 223500,
+            "ルデヤ": 224200,
             "森森": null
           },
-          "best_price": 223500,
+          "best_price": 224200,
           "best_shop": "ルデヤ",
-          "diff": -16300
+          "diff": -15600
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 223500,
+            "ルデヤ": 224200,
             "森森": null
           },
-          "best_price": 223500,
+          "best_price": 224200,
           "best_shop": "ルデヤ",
-          "diff": -16300
+          "diff": -15600
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 222500,
+            "ルデヤ": 223200,
             "森森": null
           },
-          "best_price": 222500,
+          "best_price": 223200,
           "best_shop": "ルデヤ",
-          "diff": -17300
+          "diff": -16600
         }
       ]
     },
@@ -115,59 +115,59 @@
       "list_price": 219800,
       "shop_info": {
         "ルデヤ": {
-          "price": 209000,
+          "price": 209700,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 209000,
+        "ルデヤ": 209700,
         "森森": null
       },
-      "best_price": 209000,
+      "best_price": 209700,
       "best_shop": "ルデヤ",
-      "diff": -10800,
+      "diff": -10100,
       "colors": [
+        {
+          "color": "バーガンディ",
+          "shops": {
+            "ルデヤ": 209700,
+            "森森": null
+          },
+          "best_price": 209700,
+          "best_shop": "ルデヤ",
+          "diff": -10100
+        },
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 209000,
+            "ルデヤ": 209700,
             "森森": null
           },
-          "best_price": 209000,
+          "best_price": 209700,
           "best_shop": "ルデヤ",
-          "diff": -10800
+          "diff": -10100
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 209000,
+            "ルデヤ": 209700,
             "森森": null
           },
-          "best_price": 209000,
+          "best_price": 209700,
           "best_shop": "ルデヤ",
-          "diff": -10800
-        },
-        {
-          "color": "バーガンディ",
-          "shops": {
-            "ルデヤ": 208000,
-            "森森": null
-          },
-          "best_price": 208000,
-          "best_shop": "ルデヤ",
-          "diff": -11800
+          "diff": -10100
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 208000,
+            "ルデヤ": 209700,
             "森森": null
           },
-          "best_price": 208000,
+          "best_price": 209700,
           "best_shop": "ルデヤ",
-          "diff": -11800
+          "diff": -10100
         }
       ]
     },
@@ -177,39 +177,39 @@
       "list_price": 194800,
       "shop_info": {
         "ルデヤ": {
-          "price": 197000,
+          "price": 197200,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +300円"
         }
       },
       "shops": {
-        "ルデヤ": 197000,
+        "ルデヤ": 197200,
         "森森": null
       },
-      "best_price": 197000,
+      "best_price": 197200,
       "best_shop": "ルデヤ",
-      "diff": 2200,
+      "diff": 2400,
       "colors": [
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 197000,
+            "ルデヤ": 197200,
             "森森": null
           },
-          "best_price": 197000,
+          "best_price": 197200,
           "best_shop": "ルデヤ",
-          "diff": 2200
+          "diff": 2400
         },
         {
           "color": "ディープブルー",
           "shops": {
-            "ルデヤ": 187500,
+            "ルデヤ": 187700,
             "森森": null
           },
-          "best_price": 187500,
+          "best_price": 187700,
           "best_shop": "ルデヤ",
-          "diff": -7300
+          "diff": -7100
         },
         {
           "color": "コズミックオレンジ",

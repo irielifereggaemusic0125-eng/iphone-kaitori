@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:12",
+  "updated_at": "2026-12-25 18:45",
   "source": [
     "ルデヤ",
     "森森"
@@ -11,39 +11,39 @@
       "list_price": 364800,
       "shop_info": {
         "ルデヤ": {
-          "price": 354200,
+          "price": 354400,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 354200,
+        "ルデヤ": 354400,
         "森森": null
       },
-      "best_price": 354200,
+      "best_price": 354400,
       "best_shop": "ルデヤ",
-      "diff": -10600,
+      "diff": -10400,
       "colors": [
         {
           "color": "ナイトスカイ",
           "shops": {
-            "ルデヤ": 354200,
+            "ルデヤ": 354400,
             "森森": null
           },
-          "best_price": 354200,
+          "best_price": 354400,
           "best_shop": "ルデヤ",
-          "diff": -10600
+          "diff": -10400
         },
         {
           "color": "スターホワイト",
           "shops": {
-            "ルデヤ": 354200,
+            "ルデヤ": 354400,
             "森森": null
           },
-          "best_price": 354200,
+          "best_price": 354400,
           "best_shop": "ルデヤ",
-          "diff": -10600
+          "diff": -10400
         }
       ]
     },
@@ -53,59 +53,59 @@
       "list_price": 239800,
       "shop_info": {
         "ルデヤ": {
-          "price": 231200,
+          "price": 231500,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 231200,
+        "ルデヤ": 231500,
         "森森": null
       },
-      "best_price": 231200,
+      "best_price": 231500,
       "best_shop": "ルデヤ",
-      "diff": -8600,
+      "diff": -8300,
       "colors": [
         {
           "color": "バーガンディ",
           "shops": {
-            "ルデヤ": 231200,
+            "ルデヤ": 231500,
             "森森": null
           },
-          "best_price": 231200,
+          "best_price": 231500,
           "best_shop": "ルデヤ",
-          "diff": -8600
+          "diff": -8300
         },
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 224200,
+            "ルデヤ": 224500,
             "森森": null
           },
-          "best_price": 224200,
+          "best_price": 224500,
           "best_shop": "ルデヤ",
-          "diff": -15600
+          "diff": -15300
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 224200,
+            "ルデヤ": 224500,
             "森森": null
           },
-          "best_price": 224200,
+          "best_price": 224500,
           "best_shop": "ルデヤ",
-          "diff": -15600
+          "diff": -15300
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 223200,
+            "ルデヤ": 223500,
             "森森": null
           },
-          "best_price": 223200,
+          "best_price": 223500,
           "best_shop": "ルデヤ",
-          "diff": -16600
+          "diff": -16300
         }
       ]
     },
@@ -115,59 +115,59 @@
       "list_price": 219800,
       "shop_info": {
         "ルデヤ": {
-          "price": 210000,
+          "price": 210500,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 210000,
+        "ルデヤ": 210500,
         "森森": null
       },
-      "best_price": 210000,
+      "best_price": 210500,
       "best_shop": "ルデヤ",
-      "diff": -9800,
+      "diff": -9300,
       "colors": [
         {
           "color": "バーガンディ",
           "shops": {
-            "ルデヤ": 210000,
+            "ルデヤ": 210500,
             "森森": null
           },
-          "best_price": 210000,
+          "best_price": 210500,
           "best_shop": "ルデヤ",
-          "diff": -9800
+          "diff": -9300
         },
         {
           "color": "グレイシャー",
           "shops": {
-            "ルデヤ": 210000,
+            "ルデヤ": 210500,
             "森森": null
           },
-          "best_price": 210000,
+          "best_price": 210500,
           "best_shop": "ルデヤ",
-          "diff": -9800
+          "diff": -9300
         },
         {
           "color": "ブラック",
           "shops": {
-            "ルデヤ": 210000,
+            "ルデヤ": 210500,
             "森森": null
           },
-          "best_price": 210000,
+          "best_price": 210500,
           "best_shop": "ルデヤ",
-          "diff": -9800
+          "diff": -9300
         },
         {
           "color": "シルバー",
           "shops": {
-            "ルデヤ": 210000,
+            "ルデヤ": 210500,
             "森森": null
           },
-          "best_price": 210000,
+          "best_price": 210500,
           "best_shop": "ルデヤ",
-          "diff": -9800
+          "diff": -9300
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 04:15",
+  "updated_at": "2026-12-26 11:03",
   "source": [
     "ルデヤ",
     "森森"
@@ -11,39 +11,39 @@
       "list_price": 364800,
       "shop_info": {
         "ルデヤ": {
-          "price": 354400,
+          "price": 354600,
           "mail_deduct": null,
           "mail_price": null,
           "memo": "郵送買取 +500円"
         }
       },
       "shops": {
-        "ルデヤ": 354400,
+        "ルデヤ": 354600,
         "森森": null
       },
-      "best_price": 354400,
+      "best_price": 354600,
       "best_shop": "ルデヤ",
-      "diff": -10400,
+      "diff": -10200,
       "colors": [
         {
           "color": "ナイトスカイ",
           "shops": {
-            "ルデヤ": 354400,
+            "ルデヤ": 354600,
             "森森": null
           },
-          "best_price": 354400,
+          "best_price": 354600,
           "best_shop": "ルデヤ",
-          "diff": -10400
+          "diff": -10200
         },
         {
           "color": "スターホワイト",
           "shops": {
-            "ルデヤ": 354400,
+            "ルデヤ": 354600,
             "森森": null
           },
-          "best_price": 354400,
+          "best_price": 354600,
           "best_shop": "ルデヤ",
-          "diff": -10400
+          "diff": -10200
         }
       ]
     },
